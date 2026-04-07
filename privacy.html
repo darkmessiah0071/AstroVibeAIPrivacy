@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy – AstroVibe AI</title>
+<meta name="description" content="Privacy Policy for AstroVibe AI Chrome Extension. We collect no personal data. All processing is on-device.">
+<style>
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  :root{
+    --bg:#05000e;--purple:#a855f7;--pink:#ec4899;
+    --text:#f0e6ff;--muted:#8b6aad;--border:rgba(168,85,247,.15);
+  }
+  body{
+    background:radial-gradient(ellipse 60% 40% at 10% 0%,#180030,transparent 55%),var(--bg);
+    color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+    min-height:100vh;line-height:1.75;
+  }
+  a{color:var(--purple)}a:hover{text-decoration:underline}
+
+  nav{
+    display:flex;align-items:center;justify-content:space-between;
+    padding:18px 40px;border-bottom:1px solid var(--border);
+    background:rgba(5,0,14,.85);backdrop-filter:blur(12px);
+    position:sticky;top:0;z-index:100;
+  }
+  .nav-logo{
+    font-size:16px;font-weight:800;
+    background:linear-gradient(120deg,#c084fc,#f0abfc);
+    -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+    text-decoration:none;
+  }
+  .nav-home{font-size:13px;color:var(--muted);text-decoration:none}
+  .nav-home:hover{color:var(--text)}
+
+  .page{max-width:760px;margin:0 auto;padding:60px 24px 80px}
+
+  .page-badge{
+    display:inline-block;font-size:10px;font-weight:700;letter-spacing:1px;
+    text-transform:uppercase;color:var(--pink);background:rgba(236,72,153,.1);
+    border:1px solid rgba(236,72,153,.22);padding:4px 12px;border-radius:20px;margin-bottom:20px;
+  }
+  h1{font-size:clamp(26px,4vw,38px);font-weight:900;letter-spacing:-.4px;margin-bottom:10px;
+     background:linear-gradient(135deg,#f0e6ff,#c084fc);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+  .updated{font-size:12px;color:var(--muted);margin-bottom:40px;padding-bottom:28px;border-bottom:1px solid var(--border)}
+
+  h2{font-size:18px;font-weight:700;margin:40px 0 12px;color:var(--text)}
+  h3{font-size:15px;font-weight:600;margin:24px 0 8px;color:#c084fc}
+  p{font-size:14px;color:#c4aae0;margin-bottom:14px;line-height:1.8}
+  ul{padding-left:20px;margin-bottom:14px}
+  li{font-size:14px;color:#c4aae0;margin-bottom:7px;line-height:1.7}
+  li::marker{color:var(--purple)}
+
+  .highlight-box{
+    background:rgba(168,85,247,.07);border:1px solid rgba(168,85,247,.22);
+    border-radius:12px;padding:18px 20px;margin:20px 0;
+  }
+  .highlight-box p{margin-bottom:0;color:var(--text);font-size:13.5px}
+
+  .contact-box{
+    background:rgba(255,255,255,.04);border:1px solid var(--border);
+    border-radius:12px;padding:20px 22px;margin-top:40px;
+  }
+  .contact-box h2{margin-top:0}
+  .contact-box p{margin-bottom:8px}
+
+  footer{
+    text-align:center;padding:32px 24px;border-top:1px solid var(--border);
+    font-size:12px;color:var(--muted);
+  }
+  footer a{color:var(--purple)}
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="nav-logo" href="index.html">🔮 AstroVibe AI</a>
+  <a class="nav-home" href="index.html">← Back to Home</a>
+</nav>
+
+<div class="page">
+
+  <div class="page-badge">Legal</div>
+  <h1>Privacy Policy</h1>
+  <div class="updated">Last updated: April 2025 &nbsp;·&nbsp; Effective immediately upon installation</div>
+
+  <div class="highlight-box">
+    <p>🔒 <strong>The short version:</strong> AstroVibe AI does not collect, store, transmit, or sell any personal data. No account is required. All AI processing happens on your device. The extension cannot identify you in any way.</p>
+  </div>
+
+  <h2>1. Who We Are</h2>
+  <p>AstroVibe AI is a Chrome browser extension developed and published by an independent developer operating under the name <strong>AstroVibe AI</strong>. This Privacy Policy explains how the extension handles information when you use it.</p>
+
+  <h2>2. Information We Do Not Collect</h2>
+  <p>We want to be unambiguous: <strong>AstroVibe AI collects no personal information whatsoever.</strong> Specifically, we do not collect:</p>
+  <ul>
+    <li>Your name, email address, phone number, or any contact information</li>
+    <li>Your IP address or approximate location</li>
+    <li>Your browsing history or activity on any website</li>
+    <li>Device identifiers, hardware information, or operating system details</li>
+    <li>Any data about the websites you visit</li>
+    <li>Demographic information of any kind</li>
+    <li>Usage analytics, crash reports, or telemetry data</li>
+    <li>Payment details (all payments are handled directly by Stripe via ExtensionPay)</li>
+  </ul>
+
+  <h2>3. What the Extension Stores Locally</h2>
+  <p>AstroVibe AI uses Chrome's built-in <code>chrome.storage.local</code> API to store a small amount of data <strong>on your device only</strong>. This data never leaves your browser and is not accessible to us or any third party:</p>
+  <ul>
+    <li><strong>Your selected zodiac sign</strong> — so the extension remembers your preference between sessions</li>
+    <li><strong>Your cached daily horoscope</strong> — stored locally so your reading remains consistent throughout the day and does not require repeated network calls</li>
+    <li><strong>Your subscription status</strong> — a flag indicating whether you have an active paid plan (managed by ExtensionPay)</li>
+    <li><strong>Review reward status</strong> — a flag and timestamp if you have claimed the free-month review reward</li>
+    <li><strong>Read count</strong> — an anonymous counter used only to show a one-time in-app review prompt after 7 readings</li>
+  </ul>
+  <p>All of this data is stored only on your local device and can be cleared at any time by removing the extension or clearing Chrome extension storage.</p>
+
+  <h2>4. Network Requests Made by the Extension</h2>
+  <p>The extension makes the following outbound network requests on your behalf. No personally identifiable information is included in any of these requests:</p>
+
+  <h3>4.1 Horoscope Data (Free Public APIs)</h3>
+  <p>To deliver your daily horoscope, the extension contacts one of two free public APIs:</p>
+  <ul>
+    <li><strong>horoscope-app-api.vercel.app</strong> — Primary source. Request contains only your chosen zodiac sign (e.g. "scorpio") and the word "TODAY". No user data.</li>
+    <li><strong>aztro.sameerkumar.website</strong> — Secondary fallback. Same data: sign name and day. No user data.</li>
+  </ul>
+  <p>If both APIs are unavailable, horoscope text is generated entirely on your device from a built-in content library. No network request is made in this case.</p>
+
+  <h3>4.2 ExtensionPay (Subscription Verification)</h3>
+  <p>If you choose to purchase a paid plan, the extension communicates with <strong>extensionpay.com</strong> to verify your subscription status. ExtensionPay is powered by Stripe. The only identifier used is your anonymous Chrome extension installation ID, which cannot be linked to your identity. You can review ExtensionPay's privacy practices at <a href="https://extensionpay.com" target="_blank" rel="noopener">extensionpay.com</a>.</p>
+
+  <h3>4.3 On-Device AI (Gemini Nano)</h3>
+  <p>Premium users on Yearly and Lifetime plans may access AI-generated "Cosmic Vibe" summaries. This feature uses <strong>Chrome's built-in Gemini Nano</strong> — an on-device AI model that runs entirely within your browser. No data is sent to Google or any external server. If on-device AI is not available on your device, the feature gracefully falls back to pre-written content with no network call.</p>
+
+  <h2>5. Payments and Billing</h2>
+  <p>All payment processing is handled entirely by <strong>Stripe</strong> via the ExtensionPay platform. AstroVibe AI never sees, stores, or processes your payment card details. When you upgrade, you are redirected to ExtensionPay's secure payment page. Please review Stripe's Privacy Policy at <a href="https://stripe.com/privacy" target="_blank" rel="noopener">stripe.com/privacy</a> for details on how payment data is handled.</p>
+
+  <h2>6. Third-Party Services Summary</h2>
+  <ul>
+    <li><strong>horoscope-app-api.vercel.app</strong> — Free public horoscope API. No account. No auth. Sign name + day only.</li>
+    <li><strong>aztro.sameerkumar.website</strong> — Free public horoscope API. No account. No auth. Sign name + day only.</li>
+    <li><strong>extensionpay.com / Stripe</strong> — Payment processing for optional upgrades. Subject to their own privacy policies.</li>
+    <li><strong>Chrome Gemini Nano</strong> — On-device AI. No external data transmission.</li>
+  </ul>
+  <p>We have no advertising partners. We do not use analytics services. We do not use tracking pixels or cookies of any kind.</p>
+
+  <h2>7. Data Sharing and Sale</h2>
+  <p>We do not sell, rent, trade, or share any user data with any third party for any purpose. There is no data to share — we do not collect it.</p>
+
+  <h2>8. Children's Privacy</h2>
+  <p>AstroVibe AI does not knowingly collect any information from children under the age of 13. The extension contains no features directed at children and does not require any personal information to operate.</p>
+
+  <h2>9. Your Rights</h2>
+  <p>Because we do not collect personal data, there is no personal data for us to provide, correct, export, or delete on your behalf. All locally stored data (your sign preference, cached reading, etc.) can be cleared at any time by uninstalling the extension or clearing Chrome's extension storage via <code>chrome://settings/content/all</code>.</p>
+  <p>If you are located in the European Union (GDPR) or California (CCPA), please note that we do not collect, process, or sell personal data, and therefore the substantive obligations under these frameworks do not apply. We are committed to full compliance regardless.</p>
+
+  <h2>10. Data Security</h2>
+  <p>All data stored by the extension is held in Chrome's sandboxed extension storage on your local device, subject to Chrome's own security model. We do not operate servers that store user data, so there is no server-side data breach risk associated with this extension.</p>
+
+  <h2>11. Changes to This Policy</h2>
+  <p>We may update this Privacy Policy from time to time. Any changes will be reflected on this page with an updated effective date. Continued use of the extension after changes are posted constitutes your acceptance of the updated policy. We will not make changes that reduce your privacy protections without clear notice.</p>
+
+  <h2>12. Compliance</h2>
+  <p>This extension and this Privacy Policy are designed to comply with:</p>
+  <ul>
+    <li>Chrome Web Store Developer Program Policies</li>
+    <li>Google's User Data Privacy Policy for Chrome Extensions</li>
+    <li>General Data Protection Regulation (GDPR) — EU/UK</li>
+    <li>California Consumer Privacy Act (CCPA)</li>
+  </ul>
+
+  <div class="contact-box">
+    <h2>13. Contact</h2>
+    <p>If you have any questions about this Privacy Policy or how AstroVibe AI handles data, please contact us at:</p>
+    <p><strong>Email:</strong> <a href="mailto:imdarkmessiah007@gmail.com">imdarkmessiah007@gmail.com</a></p>
+    <p><strong>GitHub:</strong> <a href="https://github.com/darkmessiah0071/AstroVibeAIPrivacy" target="_blank" rel="noopener">github.com/darkmessiah0071/AstroVibeAIPrivacy</a></p>
+    <p style="margin-top:12px;font-size:12px;color:var(--muted)">We aim to respond to all privacy-related inquiries within 5 business days.</p>
+  </div>
+
+</div>
+
+<footer>
+  <p>© 2025 AstroVibe AI &nbsp;·&nbsp; <a href="index.html">Home</a> &nbsp;·&nbsp; <a href="https://chromewebstore.google.com/detail/omfeneajonagaggoaahgdiinanobogie" target="_blank" rel="noopener">Chrome Web Store</a></p>
+</footer>
+
+</body>
+</html>
